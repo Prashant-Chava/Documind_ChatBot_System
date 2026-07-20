@@ -1,0 +1,21 @@
+# Environment
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Uploaded documents & vector DB (runtime data, not source)
+uploads/*
+!uploads/.gitkeep
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log

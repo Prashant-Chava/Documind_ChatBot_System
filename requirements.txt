@@ -1,0 +1,8 @@
+# DocuMind - full project dependencies (backend + frontend)
+# For backend-only deployment, you can use backend/requirements.txt instead.
+
+-r backend/requirements.txt
+
+# Frontend
+streamlit==1.41.1
+requests==2.32.3
